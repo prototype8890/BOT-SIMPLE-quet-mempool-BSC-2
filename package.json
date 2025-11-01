@@ -1,0 +1,37 @@
+{
+  "name": "bsc-mempool-scanner",
+  "version": "2.0.0",
+  "description": "BSC Mempool Scanner với advanced filters: vanity, similarity, tax, liquidity - Full version",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "bsc",
+    "binance",
+    "smart-chain",
+    "mempool",
+    "scanner",
+    "sniper",
+    "bot",
+    "crypto",
+    "defi",
+    "pancakeswap",
+    "telegram",
+    "maestro"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
